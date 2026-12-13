@@ -1,0 +1,21 @@
+====================================================================
+BÁO CÁO ĐO KÍCH THƯỚC APK TRƯỚC VÀ SAU R8 / PROGUARD (LAB A14)
+Dự án: A14_231A290089 (vn.edu.vhu.ltdd.a13crud)
+Version: versionCode = 2, versionName = "1.1"
+Tệp đo: app/build/outputs/apk/release/app-release.apk
+====================================================================
+
+1. Trước khi bật R8 (isMinifyEnabled = false, isShrinkResources = false):
+   - Kích thước chính xác: 5,616,988 bytes
+   - Quy đổi MB (hệ 1024 / MiB): 5.36 MB (5,485.34 KB)
+   - Quy đổi MB (hệ 1000 / SI): 5.62 MB
+
+2. Sau khi bật R8 (isMinifyEnabled = true, isShrinkResources = true):
+   - Kích thước chính xác: 2,372,364 bytes
+   - Quy đổi MB (hệ 1024 / MiB): 2.26 MB (2,316.76 KB)
+   - Quy đổi MB (hệ 1000 / SI): 2.37 MB
+
+3. So sánh hiệu quả tối ưu:
+   - Giảm được: 3,244,624 bytes (3.09 MiB / 3.24 MB)
+   - Tỉ lệ giảm dung lượng: 57.76%
+====================================================================

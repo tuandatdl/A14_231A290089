@@ -1,0 +1,4 @@
+--------- beginning of main
+12-13 14:59:13.716  8882  8882 D A14_231A290089: onCreate: tạo bảng sinh_vien (bản 2)
+12-13 14:59:13.725  8882  8882 D A14_231A290089: napLai: hienThi=3, tong=3, dtb=8.4
+12-13 14:59:13.725  8882  8882 I A14_231A290089: Thống kê lớp: 3 SV, TB=8.40 (Giỏi), Đạt=100.0%
